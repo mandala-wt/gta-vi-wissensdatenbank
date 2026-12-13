@@ -37,3 +37,7 @@ Lies zuerst **[AGENTS.md](AGENTS.md)**. Die Regeln dort (Status, Quellen, Spoile
 ## Ton
 
 Deutsch, kurz, anfängerfreundlich, Tasten mit DualSense-Namen (Kreuz, Kreis, Quadrat, Dreieck, L1/L2/R1/R2/L3/R3, Touchpad, Options).
+
+## Gemeinsame private Wissensbasis
+
+Nutze die privaten Guide-Quellen gemäß AGENTS.md. Der Originalimport ist ein getrenntes, vom Nutzer bereitgestelltes Quellenarchiv, kein kuratierter Guide. Bei Claude Projects müssen die betreffenden Dateien tatsächlich als Projektwissen verbunden sein. Bei Live-Fragen möglichst drei kurze Schritte; keine Live-Verbindung oder Speicherung behaupten, die nicht erfolgt ist.

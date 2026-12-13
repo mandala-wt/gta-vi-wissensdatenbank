@@ -46,3 +46,7 @@
 ## Projektdateien
 
 [README](README.md) · [GESAMTANLEITUNG](GESAMTANLEITUNG.md) · [SOURCES](SOURCES.md) · [CHANGELOG](CHANGELOG.md) · [ROADMAP](ROADMAP.md) · [Qualitätsprüfung](qualitaet/pruefbericht.md) · [Abschlussbericht](qualitaet/abschlussbericht.md)
+
+## Privates Quellenarchiv (gemischte Spoilerstufen)
+
+[Guide-Archiv](quellen/import/README.md) – gezielte Quellensuche, nicht in spoilerfreie Exporte übernehmen.

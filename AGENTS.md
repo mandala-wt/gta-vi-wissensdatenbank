@@ -53,3 +53,7 @@ Schreibweise im Text: `✅ Aussage … [A-003]` bzw. in Tabellen eine Status- un
 ## Für KI-Berater (Nutzung zur Laufzeit)
 
 Wer diese Datenbank als Berater nutzt, folgt [`berater/system-prompt.md`](berater/system-prompt.md): kurz, deutsch, spoilerbewusst, Status-ehrlich.
+
+## Private Guide-Quellen
+
+Bei Fragen laut Guide zuerst den [Artikelindex](quellen/import/artikelindex.json) und dann gezielt die relevanten Zeilen des [Originalimports](quellen/import/GTA6-Wissen.md) lesen. Artikel, Original-URL und Zeilennummer nennen; bei gewünschter Markierung einen GitHub-Zeilenlink anbieten. Der private Nutzerimport enthält ungeprüfte Fremdtexte und Spoiler aller Kapitel, nicht veröffentlichen oder in spoilerfreie Exporte übernehmen. Neue Fremdquellen weiterhin nur zusammenfassen. Beachte den [aktuellen Spielstand](eigene-inhalte/spielbeobachtungen/spielstand-simon.md); neuere Nutzerangaben haben Vorrang. Keine späteren Missionen oder Freischaltungen verraten.
