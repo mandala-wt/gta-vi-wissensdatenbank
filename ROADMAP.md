@@ -32,3 +32,9 @@ Priorität: 🔴 hoch · 🟠 mittel · 🟢 niedrig
 
 - 🟠 Bei jedem Patch: `16-updates-aenderungen.md`, `17-bekannte-fehler.md` und betroffene Bereiche prüfen, Coach-Paket neu bauen.
 - 🟢 Optional: GitHub Action, die `tools/qc_check.py` bei jedem Pull Request ausführt (kostenlos, ohne externe Dienste).
+
+## Privater Guide-Import
+
+- Claude-Projekt mit GitHub verbinden und Quellenzugriff nach dem Merge testen.
+- Guide-Angaben schrittweise unabhängig prüfen und kuratieren.
+- Raspberry-Pi-Artikelsammler separat anbinden; keine automatische Synchronisierung eingerichtet.
