@@ -2,6 +2,11 @@
 
 Alle Änderungen an der Wissensdatenbank. Format: neueste oben. Datumsformat JJJJ-MM-TT.
 
+## [0.1.3] – 2026-12-13
+
+- Privater Guide-Import mit 177 Artikeln und Zeilenindex, gemeinsame Beraterregeln und persönlicher Spielstand.
+- Roharchiv von der Prüfung kuratierter Markdown-Dateien getrennt; kein Bestandteil des spoilerfreien Exports.
+
 ## [0.1.2] – 2026-11-26
 
 ### Geändert
