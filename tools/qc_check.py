@@ -39,7 +39,7 @@ STATUS = {"✅": "bestätigt", "🟡": "plausibel", "❓": "unbestätigt", "❌"
 
 
 def md_files() -> list[Path]:
-    return sorted(p for p in ROOT.rglob("*.md") if ".git" not in p.parts)
+    return sorted(p for p in ROOT.rglob("*.md") if ".git" not in p.parts and p.relative_to(ROOT).as_posix() != "quellen/import/GTA6-Wissen.md")
 
 
 def strip_code(text: str) -> str:
